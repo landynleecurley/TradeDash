@@ -100,7 +100,7 @@ export function AuthBrandPanel({ subtitle = DEFAULT_SUBTITLE }: { subtitle?: str
 
       {/* Trust line */}
       <p className="relative text-xs text-muted-foreground">
-        256-bit encryption · SIPC insured · No commission trades
+        Paper trading · No real money at risk · Real-time market data
       </p>
     </div>
   );
